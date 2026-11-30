@@ -6,7 +6,8 @@
      like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=2294225f-c981-4457-b38b-7661cda8e206
      Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>محمود محمد — أخصائي أنظمة IT</title>
+<title>Nova — خدمات IT | محمود محمد</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <meta name="description" content="محمود محمد، أخصائي أنظمة ومعلومات: Windows Server، Active Directory، شبكات، وأدوات Python." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,6 +89,7 @@
     background:linear-gradient(145deg,var(--accent),var(--accent-2));
     color:#04120F;font-family:"Noto Kufi Arabic",sans-serif;font-weight:900;font-size:1.05rem;
   }
+  .brand-logo{width:34px;height:34px;border-radius:11px;object-fit:cover}
   .brand-name{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.18em;color:var(--muted);white-space:nowrap}
   .nav-links{display:flex;align-items:center;gap:2px}
   .nav-links a{
@@ -368,8 +370,8 @@
 <div class="nav-shell">
   <nav class="nav" id="nav">
     <a class="brand" href="#home">
-      <span class="brand-mark" data-en="M">م</span>
-      <span class="brand-name">MAHMOUD.M</span>
+      <img class="brand-logo" src="nova-logo.jpg" alt="Nova" width="34" height="34" />
+      <span class="brand-name">NOVA</span>
     </a>
     <div class="nav-links" id="navLinks">
       <a href="#home" class="active" data-en="Home">الرئيسية</a>
@@ -624,7 +626,7 @@
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="year">2026</span> <span data-en="Mahmoud Mohamed">محمود محمد</span></span>
+    <span>© <span id="year">2026</span> <span data-en="Nova IT Services · Mahmoud Mohamed">Nova لخدمات IT · محمود محمد</span></span>
     <span data-en="Built from scratch.">معمول من الصفر.</span>
   </div>
 </footer>
@@ -665,7 +667,7 @@
     root.setAttribute('lang', next === 'en' ? 'en' : 'ar');
     root.setAttribute('dir', next === 'en' ? 'ltr' : 'rtl');
     document.getElementById('langBtn').textContent = next === 'en' ? 'ع' : 'EN';
-    document.title = next === 'en' ? 'Mahmoud Mohamed — IT System Specialist' : 'محمود محمد — أخصائي أنظمة IT';
+    document.title = next === 'en' ? 'Nova — IT Services | Mahmoud Mohamed' : 'Nova — خدمات IT | محمود محمد';
   }
   document.getElementById('langBtn').addEventListener('click', function(){
     applyLang(lang === 'ar' ? 'en' : 'ar');
